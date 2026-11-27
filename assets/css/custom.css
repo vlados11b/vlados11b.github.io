@@ -315,6 +315,52 @@ section#skills .progress-bar,
   color: #cbd5e1;
 }
 
+
+.kanban-page .kanban-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 70px;
+}
+
+.kanban-page .skill-card-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.kanban-page .skill-status-select {
+  background-color: #0f172a;
+  color: #38bdf8;
+  border: 1px solid rgba(0, 212, 255, 0.45);
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-family: 'Raleway', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kanban-page .skill-status-select:hover,
+.kanban-page .skill-status-select:focus {
+  outline: none;
+  border-color: #00d4ff;
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.25);
+}
+
+.kanban-page .kanban-reset-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.kanban-page .kanban-reset-btn {
+  padding: 9px 18px !important;
+  font-size: 0.85rem !important;
+}
+
 .kanban-page .kanban-column {
   display: flex;
   flex-direction: column;
@@ -420,6 +466,14 @@ section#skills .progress-bar,
   .kanban-stats-bar,
   .kanban-page .skills-progress-stats {
     grid-template-columns: 1fr;
+  }
+
+  .kanban-page .kanban-reset-actions {
+    justify-content: stretch;
+  }
+
+  .kanban-page .kanban-reset-btn {
+    width: 100%;
   }
 }
 
@@ -571,10 +625,6 @@ section#skills .progress-bar,
     right: 5%;
   }
 }
-
-/* ==========================================================================
-   11 laboratorinis darbas: Kontaktų forma, validacija, mygtukai ir rezultatai
-   ========================================================================== */
 
 .contact-page .lab11-form-wrapper {
   background: rgba(15, 23, 42, 0.82);
